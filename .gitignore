@@ -1,0 +1,14 @@
+**/out/
+**/bin/
+**/build/
+**/debug/
+**/release/
+**/*.vec
+**/*.vci
+**/*.sca
+.metadata/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*~

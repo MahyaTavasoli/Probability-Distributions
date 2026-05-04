@@ -1,0 +1,9 @@
+# Commands to extract Uniform Distribution data
+scavetool x "General-0-dist=uniform,N=100-.vec" -F CSV-R -o uni_100.csv
+scavetool x "General-1-dist=uniform,N=1000-.vec" -F CSV-R -o uni_1000.csv
+scavetool x "General-2-dist=uniform,N=10000-.vec" -F CSV-R -o uni_10000.csv
+
+# Commands to extract Exponential Distribution data
+scavetool x "General-3-dist=exponential,N=100-.vec" -F CSV-R -o exp_100.csv
+scavetool x "General-4-dist=exponential,N=1000-.vec" -F CSV-R -o exp_1000.csv
+scavetool x "General-5-dist=exponential,N=10000-.vec" -F CSV-R -o exp_10000.csv
